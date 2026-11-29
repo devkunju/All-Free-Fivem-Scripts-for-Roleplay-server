@@ -1,0 +1,60 @@
+# 🚀 DevKunju | Team Novex | FiveM Free Scripts & Resources
+
+Welcome to **DevKunju's FiveM Resources Repository!**
+
+This repository contains a collection of free FiveM scripts, resources, modifications, and useful tools collected for the FiveM roleplay community.
+
+Whether you're building a new FiveM server or improving an existing one, you'll find useful resources here.
+
+## 📦 What's Inside?
+
+- 🎮 Free FiveM Scripts
+- ⚙️ Server Resources
+- 🛠️ Custom Modifications
+- 🚗 Vehicle Resources
+- 👕 Clothing & EUP Resources
+- 🖥️ UI & HUD Resources
+- 🔧 Various FiveM Utilities
+
+*More resources will be added regularly!*
+
+## 📥 Installation
+
+1. Browse the repository and find the resource you need.
+2. Download the script or clone this repository.
+3. Extract the resource folder if required.
+4. Place the resource inside your FiveM server's `resources` folder.
+5. Check the resource's own installation instructions.
+6. Add the appropriate `ensure resource_name` entry to your `server.cfg`.
+7. Restart your server.
+
+## ⚠️ Important Notice
+
+- All scripts are shared for educational and community purposes.
+- Credits belong to their respective original developers.
+- Please respect the original developers' licenses and permissions.
+- Check each resource's dependencies before installation.
+- No ownership is claimed over third-party resources.
+
+## 🤝 Contributions
+
+Have a useful free FiveM resource?
+
+Feel free to contribute by submitting a Pull Request or sharing suggestions.
+
+Let's grow the FiveM development community together!
+
+## 👨‍💻 Maintained By
+
+**DevKunju**
+
+FiveM Developer | Gaming | Server Development
+
+GitHub: [@devkunju](https://github.com/devkunju)
+Discord (Team Novex) : https://discord.gg/AxQSEjJvVV
+
+---
+
+⭐ If you find this repository useful, don't forget to give it a **STAR**!
+
+**Happy Developing! 🚀**
